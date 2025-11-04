@@ -32,7 +32,7 @@ export default function Navbar() {
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
         navScrolled
           ? "bg-black/70 backdrop-blur-md shadow-lg border-b border-white/10"
-          : "bg-gradient-to-b from-black/80 to-transparent"
+          : "bg-linear-to-b from-black/80 to-transparent"
       }`}
     >
       <div className="max-w-8xl mx-auto px-10 py-4 flex items-center justify-between relative">
@@ -56,7 +56,7 @@ export default function Navbar() {
                   {link.name}
                 </span>
                 <span
-                  className={`absolute left-0 bottom-[-4px] h-[2px] bg-yellow-500 transition-all duration-300 ${
+                  className={`absolute left-0 bottom-\[-4px] h-\[2px] bg-yellow-500 transition-all duration-300 ${
                     isActive ? "w-full" : "w-0 group-hover:w-full"
                   }`}
                 ></span>
